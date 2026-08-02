@@ -1,0 +1,1547 @@
+/* ===========================================
+   GOOGLE FONT & RESET
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#081120;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    overflow-y:auto;
+
+}
+
+/* ===========================================
+   PAGE LAYOUT
+=========================================== */
+
+.page{
+
+    min-height:100vh;
+
+    width:100%;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    padding:40px;
+
+}
+
+.page.active{
+
+    display:flex;
+
+}
+
+/* ===========================================
+   BACKGROUND
+=========================================== */
+
+body{
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#07111f 0%,
+
+#0c1b36 30%,
+
+#132d59 70%,
+
+#204b92 100%
+
+);
+
+}
+
+/* ===========================================
+   COMMON CONTAINER
+=========================================== */
+
+.glass{
+
+    width:520px;
+
+    max-width:90%;
+
+    padding:60px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:
+
+    rgba(255,255,255,.10);
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.35);
+
+    z-index:10;
+
+}
+
+.glass input{
+
+    width:100%;
+
+    padding:18px 22px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:18px;
+
+    margin:24px 0 20px;
+
+}
+
+.glass input::placeholder{
+
+    color:rgba(255,255,255,.7);
+
+}
+
+button.secondary{
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    box-shadow:none;
+
+}
+
+button.secondary:hover{
+
+    background:rgba(255,255,255,.18);
+
+}
+
+.glass h1{
+
+    font-size:46px;
+
+    margin-bottom:20px;
+
+}
+
+.glass p{
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    color:#f2f2f2;
+
+}
+
+/* ===========================================
+   LETTER BOX
+=========================================== */
+
+.letter{
+
+    width:700px;
+
+    max-width:90%;
+
+    padding:60px;
+
+    background:white;
+
+    color:#333;
+
+    border-radius:25px;
+
+    box-shadow:
+
+    0 25px 70px rgba(0,0,0,.3);
+
+    line-height:2;
+
+}
+
+.letter h2{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    color:#6d5efc;
+
+}
+
+#typing{
+
+    font-size:20px;
+
+    white-space:pre-line;
+
+}
+
+/* ===========================================
+   STORY
+=========================================== */
+
+.story{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+.story h1{
+
+    font-size:50px;
+
+    line-height:1.6;
+
+}
+
+/* ===========================================
+   BUTTONS
+=========================================== */
+
+button{
+
+    padding:18px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#6b63ff;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+
+    0 12px 25px rgba(0,0,0,.2);
+
+}
+
+button:hover{
+
+    transform:
+
+    translateY(-5px)
+
+    scale(1.05);
+
+    background:#574cff;
+
+}
+
+/* ===========================================
+   SMALL TEXT
+=========================================== */
+
+.small{
+
+    margin-top:20px;
+
+    opacity:.8;
+
+    font-size:15px;
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:768px){
+
+.glass{
+
+padding:40px;
+
+}
+
+.glass h1{
+
+font-size:34px;
+
+}
+
+.glass p{
+
+font-size:17px;
+
+}
+
+.story h1{
+
+font-size:32px;
+
+}
+
+.letter{
+
+padding:35px;
+
+}
+
+}
+/* ==================================================
+                 NIGHT SKY ELEMENTS
+================================================== */
+
+#stars{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-10;
+
+}
+
+/* Every star created by JavaScript */
+
+.star{
+
+position:absolute;
+
+background:white;
+
+border-radius:50%;
+
+opacity:.8;
+
+animation:twinkle infinite alternate;
+
+}
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.2;
+
+transform:scale(.8);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1.4);
+
+}
+
+}
+
+/* ==================================================
+                    MOON
+================================================== */
+
+.moon{
+
+position:fixed;
+
+top:50px;
+
+right:90px;
+
+width:120px;
+height:120px;
+
+border-radius:50%;
+
+background:#FFF8D6;
+
+box-shadow:
+
+0 0 30px #FFF8D6,
+
+0 0 60px rgba(255,255,200,.5),
+
+0 0 120px rgba(255,255,180,.3);
+
+z-index:-8;
+
+}
+
+/* ==================================================
+                   CLOUDS
+================================================== */
+
+.cloud{
+
+position:fixed;
+
+background:white;
+
+opacity:.12;
+
+border-radius:100px;
+
+z-index:-7;
+
+}
+
+.cloud::before{
+
+content:"";
+
+position:absolute;
+
+background:white;
+
+border-radius:50%;
+
+}
+
+.cloud::after{
+
+content:"";
+
+position:absolute;
+
+background:white;
+
+border-radius:50%;
+
+}
+
+/* Cloud 1 */
+
+.cloud1{
+
+width:240px;
+height:70px;
+
+top:120px;
+
+left:-300px;
+
+animation:moveCloud1 60s linear infinite;
+
+}
+
+.cloud1::before{
+
+width:90px;
+height:90px;
+
+left:20px;
+
+top:-40px;
+
+}
+
+.cloud1::after{
+
+width:120px;
+height:120px;
+
+right:25px;
+
+top:-55px;
+
+}
+
+/* Cloud 2 */
+
+.cloud2{
+
+width:280px;
+height:80px;
+
+top:260px;
+
+left:-350px;
+
+animation:moveCloud2 90s linear infinite;
+
+}
+
+.cloud2::before{
+
+width:100px;
+height:100px;
+
+left:40px;
+
+top:-45px;
+
+}
+
+.cloud2::after{
+
+width:130px;
+height:130px;
+
+right:35px;
+
+top:-60px;
+
+}
+
+/* Cloud 3 */
+
+.cloud3{
+
+width:200px;
+height:65px;
+
+top:420px;
+
+left:-250px;
+
+animation:moveCloud3 70s linear infinite;
+
+}
+
+.cloud3::before{
+
+width:80px;
+height:80px;
+
+left:25px;
+
+top:-35px;
+
+}
+
+.cloud3::after{
+
+width:100px;
+height:100px;
+
+right:25px;
+
+top:-45px;
+
+}
+
+/* Cloud Animations */
+
+@keyframes moveCloud1{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(2100px);
+
+}
+
+}
+
+@keyframes moveCloud2{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(2300px);
+
+}
+
+}
+
+@keyframes moveCloud3{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(2200px);
+
+}
+
+}
+
+/* ==================================================
+               SHOOTING STAR
+================================================== */
+
+.shooting-star{
+
+position:fixed;
+
+top:100px;
+
+left:-250px;
+
+width:200px;
+height:3px;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+white,
+
+transparent
+
+);
+
+transform:rotate(-20deg);
+
+border-radius:50px;
+
+opacity:.8;
+
+animation:shoot 12s linear infinite;
+
+z-index:-6;
+
+}
+
+@keyframes shoot{
+
+0%{
+
+left:-300px;
+
+top:120px;
+
+opacity:0;
+
+}
+
+5%{
+
+opacity:1;
+
+}
+
+20%{
+
+left:120%;
+
+top:260px;
+
+opacity:0;
+
+}
+
+100%{
+
+opacity:0;
+
+}
+
+}
+/* ===========================================
+        FLOWERS
+=========================================== */
+
+#flowers{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-5;
+
+}
+
+.flower{
+
+position:absolute;
+
+font-size:24px;
+
+animation:flowerFall linear infinite;
+
+}
+
+@keyframes flowerFall{
+
+0%{
+
+transform:
+
+translateY(-80px)
+
+rotate(0deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(110vh)
+
+rotate(360deg);
+
+opacity:.9;
+
+}
+
+}
+
+/* ===========================================
+        PENGUIN
+=========================================== */
+
+.penguin{
+
+position:fixed;
+
+bottom:20px;
+
+right:25px;
+
+font-size:65px;
+
+animation:
+
+wave 2s infinite,
+
+floatPenguin 4s ease-in-out infinite;
+
+z-index:100;
+
+cursor:pointer;
+
+user-select:none;
+
+}
+
+@keyframes wave{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+20%{
+
+transform:rotate(-12deg);
+
+}
+
+40%{
+
+transform:rotate(12deg);
+
+}
+
+60%{
+
+transform:rotate(-8deg);
+
+}
+
+80%{
+
+transform:rotate(8deg);
+
+}
+
+100%{
+
+transform:rotate(0deg);
+
+}
+
+}
+
+@keyframes floatPenguin{
+
+0%{
+
+bottom:20px;
+
+}
+
+50%{
+
+bottom:35px;
+
+}
+
+100%{
+
+bottom:20px;
+
+}
+
+}
+
+/* ===========================================
+        GIFT
+=========================================== */
+
+#gift{
+
+font-size:100px;
+
+margin-top:35px;
+
+cursor:pointer;
+
+transition:.4s;
+
+animation:giftFloat 3s infinite;
+
+user-select:none;
+
+}
+
+#gift:hover{
+
+transform:
+
+scale(1.15)
+
+rotate(8deg);
+
+}
+
+@keyframes giftFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================================
+        ENVELOPE
+=========================================== */
+
+#envelope{
+
+font-size:90px;
+
+cursor:pointer;
+
+transition:.4s;
+
+animation:bounce 2.5s infinite;
+
+user-select:none;
+
+}
+
+#envelope:hover{
+
+transform:scale(1.1);
+
+}
+
+@keyframes bounce{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+25%{
+
+transform:translateY(-12px);
+
+}
+
+50%{
+
+transform:translateY(0);
+
+}
+
+75%{
+
+transform:translateY(-6px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================================
+        CERTIFICATE
+=========================================== */
+
+.certificate{
+
+width:850px;
+
+max-width:92%;
+
+padding:60px;
+
+text-align:center;
+
+background:white;
+
+color:#333;
+
+border-radius:30px;
+
+box-shadow:
+
+0 25px 70px rgba(0,0,0,.35);
+
+}
+
+.certificate h1{
+
+font-size:48px;
+
+margin-bottom:15px;
+
+}
+
+.certificate h2{
+
+margin-top:20px;
+
+color:#675cff;
+
+}
+
+.subtitle{
+
+margin-top:20px;
+
+margin-bottom:15px;
+
+color:#666;
+
+}
+
+.badge{
+
+font-size:75px;
+
+margin-bottom:20px;
+
+animation:rotateBadge 5s linear infinite;
+
+}
+
+@keyframes rotateBadge{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* ===========================================
+        SCORE BOX
+=========================================== */
+
+.score{
+
+display:flex;
+
+justify-content:center;
+
+gap:35px;
+
+margin-top:35px;
+
+flex-wrap:wrap;
+
+}
+
+.score div{
+
+background:#f4f5ff;
+
+padding:25px;
+
+border-radius:20px;
+
+width:180px;
+
+transition:.3s;
+
+}
+
+.score div:hover{
+
+transform:
+
+translateY(-10px)
+
+scale(1.05);
+
+}
+
+.score span{
+
+display:block;
+
+margin-top:10px;
+
+font-size:24px;
+
+font-weight:bold;
+
+color:#675cff;
+
+}
+
+/* ===========================================
+        RAINBOW CLICK EFFECT
+=========================================== */
+
+.rainbow{
+
+position:fixed;
+
+width:18px;
+height:18px;
+
+border-radius:50%;
+
+pointer-events:none;
+
+animation:rainbowFade .8s forwards;
+
+}
+
+@keyframes rainbowFade{
+
+0%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(4);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================================
+        CONFETTI
+=========================================== */
+
+.confetti{
+
+position:fixed;
+
+width:12px;
+
+height:12px;
+
+pointer-events:none;
+
+animation:confettiFall 4s linear forwards;
+
+}
+
+@keyframes confettiFall{
+
+0%{
+
+transform:
+
+translateY(-100px)
+
+rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(120vh)
+
+rotate(720deg);
+
+opacity:0;
+
+}
+
+}
+/* ===========================================
+        PAGE TRANSITIONS
+=========================================== */
+
+.page{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:
+
+    opacity .8s ease,
+
+    visibility .8s ease;
+
+}
+
+.page.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ===========================================
+        STORY ANIMATION
+=========================================== */
+
+.story{
+
+    animation:fadeStory 1.2s ease;
+
+}
+
+@keyframes fadeStory{
+
+from{
+
+opacity:0;
+
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================================
+        LETTER
+=========================================== */
+
+.letter{
+
+animation:letterAppear .8s ease;
+
+}
+
+@keyframes letterAppear{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(80px)
+
+scale(.9);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0)
+
+scale(1);
+
+}
+
+}
+
+/* ===========================================
+        GLOW EFFECTS
+=========================================== */
+
+.glass{
+
+animation:
+
+popup .8s ease,
+
+glassGlow 4s ease-in-out infinite;
+
+}
+
+@keyframes glassGlow{
+
+0%{
+
+box-shadow:
+
+0 20px 40px rgba(255,255,255,.10);
+
+}
+
+50%{
+
+box-shadow:
+
+0 20px 70px rgba(255,255,255,.25);
+
+}
+
+100%{
+
+box-shadow:
+
+0 20px 40px rgba(255,255,255,.10);
+
+}
+
+}
+
+/* ===========================================
+        BUTTON EFFECTS
+=========================================== */
+
+button{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+button::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:100%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.5),
+
+transparent
+
+);
+
+transition:.7s;
+
+}
+
+button:hover::before{
+
+left:120%;
+
+}
+
+/* ===========================================
+        CERTIFICATE
+=========================================== */
+
+.certificate{
+
+animation:certificatePop 1s ease;
+
+}
+
+@keyframes certificatePop{
+
+from{
+
+opacity:0;
+
+transform:
+
+scale(.7)
+
+rotate(-3deg);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+scale(1)
+
+rotate(0);
+
+}
+
+}
+
+/* ===========================================
+        SCROLL BAR
+=========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#0c1730;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#6b63ff;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#897dff;
+
+}
+
+/* ===========================================
+        TEXT SELECTION
+=========================================== */
+
+::selection{
+
+background:#6b63ff;
+
+color:white;
+
+}
+
+/* ===========================================
+        FRIEND NAME
+=========================================== */
+
+#friendName{
+
+color:#ff5f95;
+
+font-size:40px;
+
+margin:20px 0;
+
+}
+
+/* ===========================================
+        END MESSAGE
+=========================================== */
+
+.certificate p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-top:12px;
+
+}
+
+/* ===========================================
+        MOBILE
+=========================================== */
+
+@media(max-width:768px){
+
+.moon{
+
+width:80px;
+
+height:80px;
+
+right:20px;
+
+top:20px;
+
+}
+
+.penguin{
+
+font-size:45px;
+
+right:10px;
+
+}
+
+#gift{
+
+font-size:70px;
+
+}
+
+#envelope{
+
+font-size:70px;
+
+}
+
+.certificate{
+
+padding:35px;
+
+}
+
+.score{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.score div{
+
+width:100%;
+
+max-width:260px;
+
+}
+
+.story h1{
+
+font-size:28px;
+
+}
+
+}
